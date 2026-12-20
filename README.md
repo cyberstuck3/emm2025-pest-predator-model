@@ -1,7 +1,7 @@
 # Pest Control with a Virus and a Predator: Stability of an Eco-Epidemiological Model
 
 Group project from EMM 2025 (Universitas Gadjah Mada × Universitas Negeri
-Yogyakarta, Yogyakarta, September 2025). Our team received the **Best Speaker
+Yogyakarta x Universitas Negeri Surabaya x Nara Women's University, Yogyakarta, September 2025). Our team received the **Best Speaker
 Group (International)** award for this project.
 
 **Case.** Farmers can fight a crop pest with two biological weapons at once: a
