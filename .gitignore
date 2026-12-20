@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Mathematica
+*.nb
+
+# OS
+.DS_Store
+~$*
